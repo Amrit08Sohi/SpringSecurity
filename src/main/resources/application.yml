@@ -1,0 +1,14 @@
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: cdmcmdk
+            client-secret: ckscs
+          github:
+            client-id: mkcdlmcm
+            client-secret: mcdmc
+          facebook:
+            client-id: cnjdnjc
+            client-secret: cndc
